@@ -1,0 +1,152 @@
+/* ===================== Body & Fonts ===================== */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff5f0; /* soft warm background */
+    color: #333;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px; /* compact padding */
+    background: #6b4226; /* professional dark brown */
+}
+/* Logo round */
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+}
+/* Navbar buttons */
+.nav-buttons a {
+    color: white;
+    margin-left: 12px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: #d2691e; /* button color */
+    transition: 0.3s;
+}
+.nav-buttons a:hover {
+    background-color: #ffd700; /* hover color */
+    color: #6b4226;             /* hover text color */
+}
+
+/* ===================== Hero Section ===================== */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    margin: 20px auto;
+    max-width: 1000px;
+    border-radius: 15px;
+    /* Hero background image */
+    background-image: url('images/bg2.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: black;  /* text color for readability */
+    position: relative;
+}
+/* Overlay for readability */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.35); /* semi-transparent overlay */
+    border-radius: 15px;
+    z-index: 0;
+}
+/* Hero text above overlay */
+.hero h1, .hero .quote, .box {
+    position: relative;
+    z-index: 1;
+}
+/* Hero heading */
+.hero h1 {
+    font-family: 'Lora', serif; 
+    font-size: 40px;
+    color: black; 
+    margin-bottom: 10px;
+}
+
+/* Quotation rectangle */
+.quote {
+    background-color: rgba(255, 255, 255, 0.85); /* subtle rectangle */
+    padding: 10px 20px;
+    display: inline-block;
+    font-style: italic;
+    font-size: 16px;
+    border-radius: 8px;
+    color: #5a2d0c;
+    margin-bottom: 25px;
+}
+
+/* ===================== Cards Section ===================== */
+.box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+    flex-wrap: wrap; /* responsive for smaller screens */
+}
+
+.card {
+    background-color: #ffe4c4;
+    border: 1px solid #ddd;
+    padding: 15px;
+    width: 28%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px gray;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card h2 {
+    color: #8B0000;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* ===================== Full Page & Scroll Fix ===================== */
+html, body {
+    height: 100%;
+    overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+/* ===================== Responsive ===================== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .quote {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+
+    .box {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+    .nav-buttons a {
+        font-size: 13px;
+        padding: 4px 8px;
+    }
+}
